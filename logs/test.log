@@ -22,3 +22,27 @@
 2026-01-23 00:33:11,606 | INFO | Expected: Checkout: Overview
 2026-01-23 00:33:11,606 | INFO | Actual: Checkout: Overview
 2026-01-23 00:33:11,607 | INFO | ===== TEST FINISHED =====
+2026-01-23 00:48:58,710 | INFO | ===== TEST STARTED =====
+2026-01-23 00:49:01,411 | INFO | Step 1: Open login page
+2026-01-23 00:49:02,140 | INFO | Step 2: Enter valid credentials
+2026-01-23 00:49:02,224 | INFO | Step 3: Click Login
+2026-01-23 00:49:02,284 | INFO | Expected: URL contains 'inventory.html'
+2026-01-23 00:49:02,284 | INFO | Actual: https://www.saucedemo.com/inventory.html
+2026-01-23 00:49:02,286 | INFO | ===== TEST FINISHED =====
+2026-01-23 00:49:04,394 | INFO | ===== TEST STARTED =====
+2026-01-23 00:49:07,781 | INFO | Login
+2026-01-23 00:49:07,925 | INFO | Step 1: Add item to cart
+2026-01-23 00:49:07,976 | INFO | Step 2: Open cart
+2026-01-23 00:49:08,049 | INFO | Expected: Sauce Labs Backpack
+2026-01-23 00:49:08,049 | INFO | Actual: Sauce Labs Backpack
+2026-01-23 00:49:08,051 | INFO | ===== TEST FINISHED =====
+2026-01-23 00:49:10,149 | INFO | ===== TEST STARTED =====
+2026-01-23 00:49:13,724 | INFO | Login
+2026-01-23 00:49:13,870 | INFO | Add item to cart
+2026-01-23 00:49:13,908 | INFO | Open cart
+2026-01-23 00:49:13,957 | INFO | Click Checkout
+2026-01-23 00:49:14,005 | INFO | Fill user info
+2026-01-23 00:49:14,123 | INFO | Click Continue
+2026-01-23 00:49:14,180 | INFO | Expected: Checkout: Overview
+2026-01-23 00:49:14,180 | INFO | Actual: Checkout: Overview
+2026-01-23 00:49:14,180 | INFO | ===== TEST FINISHED =====
